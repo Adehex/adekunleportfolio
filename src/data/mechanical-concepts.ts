@@ -1,0 +1,40 @@
+import type { Project } from './projects';
+
+export const mechanicalConcepts: Project[] = [
+  {
+    id: 'cad-01',
+    slug: 'flanged-stepped-shaft',
+    title: 'Flanged Stepped Shaft',
+    category: 'mechanical',
+    type: 'Illustrative CAD Concept',
+    description: 'A shaft with stepped cylindrical geometry and a mounting flange.',
+    overview: 'The side profile shows how a shaft can transition between diameters. The end view highlights the circular flange, concentric features and a bolt-hole pattern.',
+    tools: ['Stepped geometry', 'Concentricity', 'Flange mounting'],
+    cover: { src: '/images/mechanical/flanged-stepped-shaft.svg', width: 1200, height: 840, alt: 'Front and side views of a flanged stepped shaft with four mounting holes' },
+    attribution: 'Illustration created for CAD practice. It has no manufacturing dimensions or validation.',
+  },
+  {
+    id: 'cad-02',
+    slug: 'mechanical-mounting-bracket',
+    title: 'Mechanical Mounting Bracket',
+    category: 'mechanical',
+    type: 'Illustrative CAD Concept',
+    description: 'An L-shaped mounting component with holes and a rounded transition.',
+    overview: 'An upright and a base meet at a right angle. The mounting holes illustrate how a bracket could be fastened on perpendicular faces, and the rounded transition introduces the concept of a fillet.',
+    tools: ['Mounting holes', 'Fillets', 'Bracket geometry'],
+    cover: { src: '/images/mechanical/mechanical-mounting-bracket.svg', width: 1200, height: 840, alt: 'Pictorial view of an L-shaped bracket showing the upright, base plate and mounting holes' },
+    attribution: 'Illustration created for CAD practice. It has no manufacturing dimensions or validation.',
+  },
+  {
+    id: 'cad-03',
+    slug: 'cylindrical-spacer',
+    title: 'Cylindrical Spacer',
+    category: 'mechanical',
+    type: 'Illustrative CAD Concept',
+    description: 'A cylindrical spacer with a concentric through-hole.',
+    overview: 'The end view shows the inner and outer diameters on a shared centre. The pictorial view illustrates the through-hole and how the component creates distance between mating surfaces.',
+    tools: ['Concentricity', 'Through-hole geometry', 'Part spacing'],
+    cover: { src: '/images/mechanical/cylindrical-spacer.svg', width: 1200, height: 840, alt: 'End and pictorial views of a cylindrical spacer with a central through-hole' },
+    attribution: 'Illustration created for CAD practice. It has no manufacturing dimensions or validation.',
+  },
+];

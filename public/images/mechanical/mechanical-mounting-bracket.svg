@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" fill="none">
+  <title>Mechanical mounting bracket illustrative drawing</title>
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0v40" stroke="#214260" opacity=".8"/></pattern></defs>
+  <path fill="#0d2138" d="M0 0h1200v840H0z"/><path fill="url(#grid)" d="M40 40h1120v760H40z"/>
+  <path d="M40 90V40h50m1020 0h50v50m0 660v50h-50m-1020 0H40v-50" stroke="#6aa9f8" stroke-width="2"/>
+  <g stroke="#87bfff" stroke-width="3" stroke-linejoin="round">
+    <path d="M307 494 601 349l244 119v33L552 646 307 527z" fill="#102b49"/>
+    <path d="M307 494 601 349l244 119-293 146z" fill="#173c61"/>
+    <path d="M307 494V284q0-25 24-38l245-121q24-11 24 13v211z" fill="#102b49"/>
+    <path d="m307 284 26 13m219 317v32m50-296 26 12V153q0-15-9-20l-28-13m-258 385V297q0-23 24-35l244-120"/>
+    <path d="M355 490q-22-11-22-37m22 37 222-110q22-10 23-38" stroke-dasharray="7 7" opacity=".7"/>
+    <ellipse cx="407" cy="359" rx="18" ry="24" transform="rotate(22 407 359)"/>
+    <ellipse cx="534" cy="296" rx="18" ry="24" transform="rotate(22 534 296)"/>
+    <ellipse cx="520" cy="533" rx="23" ry="12"/><ellipse cx="697" cy="446" rx="23" ry="12"/>
+    <path d="M407 359H205m315 174 57 29v123m120-239 115-58h142" stroke-dasharray="8 8" opacity=".8"/>
+  </g>
+  <g fill="#d3e8ff" font-family="monospace" font-size="17" letter-spacing="3">
+    <text x="80" y="135">MECHANICAL MOUNTING BRACKET</text><text x="96" y="390">UPRIGHT</text><text x="592" y="687">BASE PLATE</text><text x="828" y="376">MOUNTING HOLES</text>
+  </g>
+</svg>
