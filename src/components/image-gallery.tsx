@@ -42,7 +42,7 @@ export function ImageGallery({ images, title, triggerLabel }: { images: ProjectI
 
   return <>
     {triggerLabel ? <button type="button" className="button button-outline gallery-trigger" onClick={(event) => open(event.currentTarget, 0)}><Maximize2 size={16} aria-hidden /> {triggerLabel}</button> : <div className="gallery-grid" aria-label={title}>
-      {images.map((image, position) => <button key={image.src} type="button" className="gallery-preview" onClick={(event) => open(event.currentTarget, position)} aria-label={`Enlarge ${image.alt}`}>
+      {images.map((image, position) => <button key={image.src} type="button" className="gallery-preview" data-scroll-reveal="" onClick={(event) => open(event.currentTarget, position)} aria-label={`Enlarge ${image.alt}`}>
         <Image src={image.src} width={image.width} height={image.height} alt={image.alt} sizes="(max-width: 620px) 90vw, (max-width: 1000px) 45vw, 380px" />
         <span aria-hidden="true"><Maximize2 size={16} /></span>
       </button>)}

@@ -15,18 +15,18 @@ export default function MechanicalPage() {
     <DisciplineHero discipline={discipline}><DownloadCv>Download Engineering CV</DownloadCv></DisciplineHero>
     <ServiceList title="Engineering practice" discipline={discipline} />
     <section className="wrap section split-section research-feature">
-      <div><SectionHeading kicker="Academic research" title="Energy Analysis of a Hospital" /><p className="lede">{hospitalProject.description}</p><WorkLink href={`/projects/${hospitalProject.slug}`}>Read the case study</WorkLink></div>
+      <div><SectionHeading kicker="Academic research" title="Energy Analysis of a Hospital" /><p className="lede" data-scroll-reveal="">{hospitalProject.description}</p><WorkLink href={`/projects/${hospitalProject.slug}`}>Read the case study</WorkLink></div>
       <ProjectCard project={hospitalProject} />
     </section>
     <section className="section section-band"><div className="wrap">
       <SectionHeading kicker="Illustrative CAD Concepts" title="Mechanical Design Gallery" detail="Three drawings created for CAD practice. Open any drawing to inspect its geometry." />
       <ImageGallery images={drawings} title="Illustrative CAD Concepts" />
-      <div className="concept-notes">{concepts.map((project) => <article key={project.id}><h3>{project.title}</h3><p>{project.description}</p><WorkLink href={`/projects/${project.slug}`}>Drawing details</WorkLink></article>)}</div>
+      <div className="concept-notes">{concepts.map((project) => <article key={project.id} data-scroll-reveal=""><h3>{project.title}</h3><p>{project.description}</p><WorkLink href={`/projects/${project.slug}`}>Drawing details</WorkLink></article>)}</div>
     </div></section>
     <section className="wrap section"><SectionHeading title="Engineering experience" action={<WorkLink href="/experience">Experience and education</WorkLink>} /><Timeline /></section>
     <section className="section section-band"><div className="wrap split-section">
       <div><SectionHeading title="Tools and competencies" /><Competencies groups={[skillGroups[0]]} /></div>
-      <div><SectionHeading title="Education & service" /><div className="profile-note"><h3>{education.school}</h3><p>{education.degree}</p><p>{education.location} · Graduated {education.graduation}</p><p>National Youth Service Corps completed.</p><DownloadCv>Download Engineering CV</DownloadCv></div></div>
+      <div><SectionHeading title="Education & service" /><div className="profile-note" data-scroll-reveal=""><h3>{education.school}</h3><p>{education.degree}</p><p>{education.location} · Graduated {education.graduation}</p><p>National Youth Service Corps completed.</p><DownloadCv>Download Engineering CV</DownloadCv></div></div>
     </div></section>
     <ContactCta />
   </>;

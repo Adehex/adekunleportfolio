@@ -48,7 +48,7 @@ export default async function ProjectPage({ params }: RouteProps) {
       {!gallery.length && <ProjectArtwork project={project} />}
       {gallery.length > 0 && <ImageGallery images={gallery} title={`${project.title} gallery`} />}
     </section>
-    {project.sections?.length ? <section className="section section-band"><div className="wrap case-sections">{project.sections.map(({ title, text }) => <article key={title}><h2>{title}</h2><p>{text}</p></article>)}</div></section> : null}
+    {project.sections?.length ? <section className="section section-band"><div className="wrap case-sections">{project.sections.map(({ title, text }) => <article key={title} data-scroll-reveal=""><h2>{title}</h2><p>{text}</p></article>)}</div></section> : null}
     {related.length > 0 && <section className="wrap section"><SectionHeading title="Related projects" action={category && <WorkLink href={category.href}>View {category.name}</WorkLink>} /><div className="project-grid">{related.map((item) => <ProjectCard key={item.id} project={item} />)}</div></section>}
     <ContactCta />
     <StructuredData data={{

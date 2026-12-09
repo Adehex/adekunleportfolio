@@ -47,7 +47,7 @@ export function ContactForm({ online }: { online: boolean }) {
     }
   }
 
-  return <form className="contact-form" onSubmit={(event) => { void handleSubmit(onSubmit)(event); }} noValidate>
+  return <form className="contact-form" data-scroll-reveal="" onSubmit={(event) => { void handleSubmit(onSubmit)(event); }} noValidate>
     <h2>Send a message</h2>
     {!online && <p className="form-note">The form opens a draft in your email app.</p>}
     <div className="form-grid">

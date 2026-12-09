@@ -14,6 +14,6 @@ export function DisciplineHero({ discipline, children }: { discipline: Disciplin
 export function ServiceList({ title, discipline }: { title: string; discipline: Discipline }) {
   return <section className="section section-band"><div className="wrap">
     <SectionHeading title={title} />
-    <ul className="service-list">{discipline.services.map((service) => <li key={service}><Check size={17} aria-hidden /> {service}</li>)}</ul>
+    <ul className="service-list">{discipline.services.map((service) => <li key={service} data-scroll-reveal=""><Check size={17} aria-hidden /> {service}</li>)}</ul>
   </div></section>;
 }

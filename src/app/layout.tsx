@@ -4,6 +4,7 @@ import '@fontsource-variable/space-grotesk';
 import '@fontsource-variable/jetbrains-mono';
 import { Providers, SiteHeader } from '@/components/site-header';
 import { Footer } from '@/components/site-content';
+import { ScrollReveal } from '@/components/scroll-reveal';
 import { StructuredData } from '@/components/structured-data';
 import { profile } from '@/data/profile';
 import { siteDescription, siteOrigin } from '@/lib/site';
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <a className="skip-link" href="#main">Skip to content</a>
       <SiteHeader />
       <main id="main" tabIndex={-1}>{children}</main>
+      <ScrollReveal />
       <Footer />
     </Providers>
     <StructuredData data={{

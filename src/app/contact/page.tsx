@@ -20,7 +20,7 @@ export default function ContactPage() {
   return <>
     <PageIntro kicker="Contact" title="Let’s Build Something Meaningful." detail="Tell me about the role, project or collaboration you have in mind." />
     <section className="wrap section contact-grid">
-      <div className="contact-methods"><h2>Contact details</h2><p className="contact-location"><MapPin size={16} aria-hidden /> {profile.location}</p>
+      <div className="contact-methods" data-scroll-reveal=""><h2>Contact details</h2><p className="contact-location"><MapPin size={16} aria-hidden /> {profile.location}</p>
         {methods.map(({ label, value, href, icon: Icon }) => <a key={label} href={href}><Icon size={20} aria-hidden /><div><span>{label}</span><strong>{value}</strong></div><ArrowUpRight size={16} aria-hidden /></a>)}
       </div>
       <ContactForm online={deliveryConfigured()} />

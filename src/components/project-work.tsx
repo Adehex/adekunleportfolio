@@ -20,7 +20,7 @@ export function ProjectArtwork({ project }: { project: Project }) {
 export function ProjectCard({ project }: { project: Project }) {
   const category = disciplines.find(({ key }) => key === project.category);
   const skills = [...(project.technologies || []), ...(project.tools || [])].slice(0, 3);
-  return <article className="project-card">
+  return <article className="project-card" data-scroll-reveal="">
     <Link href={`/projects/${project.slug}`} className="project-card-link">
       <ProjectArtwork project={project} />
       <div className="project-card-copy">
